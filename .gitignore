@@ -1,0 +1,6 @@
+/.venv/
+/data/images/
+/data/docxs/
+/data/pdfs/
+/data/contents/
+__pycache__/
